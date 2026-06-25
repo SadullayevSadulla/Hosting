@@ -1,0 +1,13 @@
+.menu_burger nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--font);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.menu_burger nav a{
+    text-decoration: none;
+    color: black;
+}

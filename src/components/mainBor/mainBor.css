@@ -1,0 +1,188 @@
+:root {
+    --font: "Poppins";
+}
+
+.mainH {
+    padding: 56px 159px;
+    position: relative;
+    margin-top: 80px;
+}
+
+.mainH::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 55px;
+    width: 130px;
+    height: 110px;
+    background-image: url("/icon.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.mainH1 {
+    display: grid;
+    grid-template-columns: minmax(300px, 1fr) 445px;
+    gap: 40px;
+    align-items: start;
+}
+
+.mainH_left {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.mainH_right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.mainHH h1 {
+    font-size: 44px;
+    font-weight: 700;
+    font-family: var(--font);
+    max-width: 445px;
+    line-height: 55px;
+}
+
+.mainHH p {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: var(--font);
+}
+
+.mainH_card1,
+.mainH_card2,
+.mainH_card3 {
+    width: 100%;
+    max-width: 445px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0px 10px 20px 0px #29292A12;
+    padding: 39px 64px;
+    position: relative;
+}
+.card_ik p {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--font);
+    max-width: 349px;
+    color: #000000;
+    margin-block: 10px;
+}
+
+.card_h11 h1 {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--font);
+    color: black;
+}
+
+.card_h11 p {
+    font-size: 14px;
+    font-weight: 500;
+    font-family: var(--font);
+    color: #969BAB;
+}
+
+.mainS {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.mainS_h1 h1 {
+    font-size: 48px;
+    font-weight: 800;
+    font-family: var(--font);
+    color: #000000;
+    max-width: 600px;
+}
+
+.mainS_h1 p {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: var(--font);
+    max-width: 445px;
+}
+
+.mainS_img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 500px;
+}
+
+@media (max-width: 945px) {
+    .mainS {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mainS_h1 h1,
+    .mainS_h1 p {
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .mainS_img {
+        justify-content: center;
+    }
+     .mainH1 {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .mainHH {
+        text-align: center;
+    }
+
+    .mainHH h1,
+    .mainHH p {
+        margin: 0 auto;
+    }
+
+    .mainS {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mainS_h1 h1,
+    .mainS_h1 p {
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .mainHH h1 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .mainS_h1 h1 {
+        font-size: 32px;
+    }
+
+    .mainH_card1,
+    .mainH_card2,
+    .mainH_card3 {
+        padding: 25px;
+    }
+
+    .mainH::before {
+        width: 80px;
+        height: 80px;
+        left: 10px;
+    }
+}

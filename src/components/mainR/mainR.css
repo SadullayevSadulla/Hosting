@@ -1,0 +1,73 @@
+:root {
+  --font: "Poppins";
+}
+
+
+.mainR{
+    background-color: #F7FAFE;
+    padding: 80px 118px;
+    position: relative;
+}
+
+.mainRR h1{
+    font-size: 64px;
+    font-weight: 600;
+    font-family: var(--font);
+    max-width: 1024px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: auto;
+}
+.mainRR button {
+    padding: 12px 16px;
+    background-color: #B00000;
+    border-radius: 8px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 5px;
+    margin-inline: auto;
+    margin-top: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mainRR button:hover {
+    background-color: #d10000;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(176, 0, 0, 0.3);
+}
+
+.mainRR button:active {
+    transform: translateY(1px) scale(0.97);
+    box-shadow: 0 2px 8px rgba(176, 0, 0, 0.2);
+}
+
+.mainR img:nth-child(1){
+    /* position: relative; */
+    position: absolute;
+    top: 350px;
+    left: 1350px;
+}
+
+.mainR img:nth-child(2){
+    position: absolute;
+    top: 10px;
+    left: 450px;
+}
+
+.mainR img:nth-child(3){
+    position: absolute;
+    top: 350px;
+    left: 10px;
+}
+
+@media (max-width:1450px){
+    .mainR img{
+        display:none;
+    }
+}

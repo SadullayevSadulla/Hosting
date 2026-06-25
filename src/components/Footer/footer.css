@@ -1,0 +1,159 @@
+:root {
+  --font: "Poppins", sans-serif;
+  --footer-bg: #b00000;
+  --footer-text: #ffffff;
+  --footer-muted: rgba(255, 255, 255, 0.85);
+}
+
+.footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  margin-top: 80px;
+  padding: 70px 80px 30px;
+}
+
+.footer_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.footer_bosh {
+  max-width: 340px;
+}
+
+.footer_bosh img {
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+.footer_bosh p {
+  margin-top: 20px;
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--footer-muted);
+}
+
+.footer_links {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.footer_m {
+  min-width: 150px;
+}
+
+.footer_m h1 {
+  font-size: 16px;
+  font-weight: 700;
+  font-family: var(--font);
+  margin-bottom: 24px;
+}
+
+.footer_nav {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer_nav a {
+  text-decoration: none;
+  color: var(--footer-text);
+  font-size: 14px;
+  font-family: var(--font);
+  transition: 0.3s;
+}
+
+.footer_nav a:hover {
+  opacity: 0.8;
+}
+
+.footer_bottom {
+  margin-top: 50px;
+}
+
+.footer_bottom p {
+  font-size: 14px;
+  font-family: var(--font);
+  color: var(--footer-text);
+}
+
+
+
+@media (max-width: 945px) {
+  .footer {
+    padding: 60px 30px 30px;
+  }
+
+  .footer_container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer_bosh {
+    max-width: 500px;
+  }
+
+  .footer_bosh img {
+    margin: 0 auto;
+  }
+
+  .footer_links {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .footer_m {
+    text-align: center;
+  }
+
+  .footer_bottom {
+    text-align: center;
+  }
+}
+
+/* ========================= */
+/* 768px */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .footer_links {
+    gap: 40px;
+  }
+
+  .footer_m {
+    min-width: 130px;
+  }
+
+  .footer_m h1 {
+    margin-bottom: 16px;
+  }
+}
+
+/* ========================= */
+/* 480px */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 50px 20px 25px;
+  }
+
+  .footer_links {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer_bosh p {
+    font-size: 14px;
+  }
+
+  .footer_bottom p {
+    font-size: 13px;
+  }
+}
